@@ -30,7 +30,9 @@ cargo install --path .
 prwatch            # creates ~/.config/prwatch/config.toml on first run
 ```
 
-Edit the config:
+On first run, or whenever the config lists no repositories, prwatch asks for repositories to watch and saves them to the config. Your other settings and comments are kept. If stdin is not a terminal, it exits with an error instead.
+
+To change settings later, edit the config:
 
 ```toml
 repos = ["my-org/repo-a", "my-org/repo-b"]
